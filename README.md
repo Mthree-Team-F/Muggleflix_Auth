@@ -2,12 +2,12 @@
 Spring Boot starter backend for MuggleFlix authentication and future API modules.
 
 ## Tech Stack
-- Java 17
+- Java 21
 - Spring Boot 4
 - Maven Wrapper (`./mvnw`)
 
 ## Prerequisites
-- JDK 17 installed
+- JDK 21 installed
 
 Verify Java:
 ```bash
@@ -29,11 +29,11 @@ Use the Maven wrapper from the project root:
 By default, Spring Boot runs on:
 - `http://localhost:8080`
 
-If you get `release version 17 not supported`, Maven is using an older JDK.
-Set `JAVA_HOME` to a JDK 17+ path, then run again:
+If you get `release version 21 not supported`, Maven is using an older JDK.
+Set `JAVA_HOME` to a JDK 21+ path, then run again:
 
 ```bash
-export JAVA_HOME=/path/to/jdk-17-or-newer
+export JAVA_HOME=/path/to/jdk-21-or-newer
 export PATH=$JAVA_HOME/bin:$PATH
 ./mvnw spring-boot:run
 ```
